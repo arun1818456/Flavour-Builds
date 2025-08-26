@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "969917486598",
+    "firebase_url": "https://test-fcm-e69a3-default-rtdb.firebaseio.com",
+    "project_id": "test-fcm-e69a3",
+    "storage_bucket": "test-fcm-e69a3.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969917486598:android:585bb677b8c7b89f445587",
+        "android_client_info": {
+          "package_name": "com.example.time_tracker_for_doctors"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpt1ZdwQfCxHXmYn5H8zP-eq9eFbG1bZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969917486598:android:acad9d430678f66c445587",
+        "android_client_info": {
+          "package_name": "com.pearmed.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpt1ZdwQfCxHXmYn5H8zP-eq9eFbG1bZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969917486598:android:8efc57ef5c532e3c445587",
+        "android_client_info": {
+          "package_name": "com.pearmed.app.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpt1ZdwQfCxHXmYn5H8zP-eq9eFbG1bZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
